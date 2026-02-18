@@ -1,10 +1,10 @@
 import { Outlet } from "react-router-dom";
 import Navbar from "../components/Navbar";
 
-export default function Layout({isAuth}){
+export default function Layout(){
     return(
         <div>
-            <Navbar isAuth={isAuth}></Navbar>
+            <Navbar></Navbar>
             <div>
                 <Outlet></Outlet>
             </div>
